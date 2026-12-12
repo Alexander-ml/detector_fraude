@@ -1,0 +1,53 @@
+{
+  "reglas": [
+    {
+      "codigo": "R01",
+      "clase": "ReglaMontoAtipico",
+      "nombre": "Monto atípico",
+      "activa": true,
+      "peso": 30,
+      "parametros": {"desviaciones": 3}
+    },
+    {
+      "codigo": "R02",
+      "clase": "ReglaVelocidad",
+      "nombre": "Velocidad",
+      "activa": true,
+      "peso": 40,
+      "parametros": {"max_operaciones": 5, "ventana": "1h"}
+    },
+    {
+      "codigo": "R03",
+      "clase": "ReglaViajeImposible",
+      "nombre": "Viaje imposible",
+      "activa": true,
+      "peso": 35,
+      "parametros": {"max_kmh": 900}
+    },
+    {
+      "codigo": "R04",
+      "clase": "ReglaPruebaTarjeta",
+      "nombre": "Prueba de tarjeta",
+      "activa": true,
+      "peso": 25,
+      "parametros": {"monto_pequeno": 5, "min_operaciones": 3, "ventana": "10min"}
+    },
+    {
+      "codigo": "R05",
+      "clase": "ReglaBeneficiarioNuevo",
+      "nombre": "Beneficiario nuevo con monto alto",
+      "activa": true,
+      "peso": 30,
+      "parametros": {"multiplo_promedio": 3}
+    },
+    {
+      "codigo": "R06",
+      "clase": "ReglaDispositivoNuevo",
+      "nombre": "Dispositivo nuevo y transferencia",
+      "activa": true,
+      "peso": 30,
+      "parametros": {"horas": 24}
+    }
+  ],
+  "niveles": {"medio": 40, "alto": 70}
+}

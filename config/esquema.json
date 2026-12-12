@@ -1,0 +1,31 @@
+{
+  "operaciones": {
+    "columnas": {
+      "id_operacion": {"tipo": "string", "obligatoria": true},
+      "fecha_hora": {"tipo": "datetime64[ns]", "obligatoria": true},
+      "id_cliente": {"tipo": "string", "obligatoria": true},
+      "tipo_operacion": {"tipo": "category", "obligatoria": true},
+      "canal": {"tipo": "category", "obligatoria": true},
+      "id_tarjeta": {"tipo": "string", "obligatoria": false},
+      "id_cuenta_origen": {"tipo": "string", "obligatoria": false},
+      "id_beneficiario": {"tipo": "string", "obligatoria": false},
+      "id_comercio": {"tipo": "string", "obligatoria": false},
+      "categoria_comercio": {"tipo": "category", "obligatoria": false},
+      "monto": {"tipo": "float64", "obligatoria": true},
+      "moneda": {"tipo": "category", "obligatoria": true},
+      "ciudad": {"tipo": "string", "obligatoria": true},
+      "latitud": {"tipo": "float64", "obligatoria": true},
+      "longitud": {"tipo": "float64", "obligatoria": true},
+      "id_dispositivo": {"tipo": "string", "obligatoria": false},
+      "resultado": {"tipo": "category", "obligatoria": true},
+      "es_fraude": {"tipo": "int8", "obligatoria": true},
+      "tipo_fraude": {"tipo": "category", "obligatoria": false}
+    },
+    "valores_permitidos": {
+      "tipo_operacion": ["compra", "retiro", "transferencia"],
+      "canal": ["pos", "web", "app", "cajero", "billetera"],
+      "moneda": ["PEN", "USD"],
+      "resultado": ["aprobada", "rechazada"]
+    }
+  }
+}
